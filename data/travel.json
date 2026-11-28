@@ -28,7 +28,8 @@
       "AL",
       "HR",
       "ME",
-      "XK"
+      "XK",
+      "PT"
     ],
     "North America": [
       "CA"
@@ -67,6 +68,7 @@
     "NO": "Norway",
     "AL": "Albania",
     "HR": "Croatia",
-    "ME": "Montenegro"
+    "ME": "Montenegro",
+    "PT": "Portugal"
   }
 }
